@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Expense Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+{% include "navbar.html" %}
+
+<div class="container">
+
+<h2>Add Expense</h2>
+
+<form action="/add" method="post" class="expense-form">
+    <label>Amount</label>
+    <input type="number" name="amount" required>
+
+    <label>Category</label>
+    <input type="text" name="category" required>
+
+    <label>Date</label>
+    <input type="date" name="date" required>
+
+    <label>Note</label>
+    <input type="text" name="note">
+
+    <button type="submit">Add Expense</button>
+</form>
+
+
+</div>
+</body>
+</html>
